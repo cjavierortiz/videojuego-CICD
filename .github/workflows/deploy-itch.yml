@@ -1,0 +1,80 @@
+# Compila el juego para Web y lo publica en itch.io
+# Se ejecuta cuando hay un push a master (por ejemplo, al hacer merge de develop a master)
+# o a mano desde la pestaña Actions de GitHub (botón "Run workflow").
+#
+# Secretos (Settings > Secrets and variables > Actions > Secrets):
+#   UNITY_LICENSE   contenido completo del archivo Unity_lic.ulf
+#   UNITY_EMAIL     correo de tu cuenta de Unity
+#   UNITY_PASSWORD  contraseña de tu cuenta de Unity
+#   BUTLER_API_KEY  API key de itch.io (itch.io/user/settings/api-keys)
+#
+# Variables (Settings > Secrets and variables > Actions > Variables):
+#   ITCH_USER  tu usuario de itch.io en minúsculas
+#   ITCH_GAME  el nombre del juego en la URL de itch.io, en minúsculas
+
+name: Publicar en itch.io
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build-y-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Liberar espacio en disco (la imagen de Unity pesa varios GB)
+        uses: jlumbroso/free-disk-space@v1.3.1
+        with:
+          tool-cache: false
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: true
+          swap-storage: true
+
+      - name: Descargar el código
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Cache de la carpeta Library (builds más rápidos)
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-WebGL-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-WebGL-
+
+      - name: Compilar para Web con Unity
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          targetPlatform: WebGL
+          buildMethod: BuildScript.BuildWeb
+
+      - name: Buscar la carpeta con index.html
+        id: carpeta
+        run: |
+          INDEX=$(find build -name index.html | head -n 1)
+          if [ -z "$INDEX" ]; then echo "No se encontró index.html"; exit 1; fi
+          echo "ruta=$(dirname "$INDEX")" >> "$GITHUB_OUTPUT"
+          echo "Build en: $(dirname "$INDEX")"
+
+      - name: Instalar butler (herramienta oficial de itch.io)
+        run: |
+          curl -L -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d butler
+          chmod +x butler/butler
+          ./butler/butler -V
+
+      - name: Subir a itch.io
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+        run: |
+          ./butler/butler push "${{ steps.carpeta.outputs.ruta }}" \
+            "${{ vars.ITCH_USER }}/${{ vars.ITCH_GAME }}:html5" \
+            --userversion "1.0.${{ github.run_number }}"
