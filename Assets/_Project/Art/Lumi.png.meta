@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 310257fed06335e42bcc2ec22f5003bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7810814689558352980
+    second: Lumi_0
+  - first:
+      213: -6893293090229298529
+    second: Lumi_1
+  - first:
+      213: -5871403423793490943
+    second: Lumi_2
+  - first:
+      213: 5075047390884642549
+    second: Lumi_3
+  - first:
+      213: 1284866169439035425
+    second: Lumi_4
+  - first:
+      213: -5452666462497996064
+    second: Lumi_5
+  - first:
+      213: -4527772024970301221
+    second: Lumi_6
+  - first:
+      213: 7987257359121885937
+    second: Lumi_7
+  - first:
+      213: -2252797936619406310
+    second: Lumi_8
+  - first:
+      213: -852999716201264351
+    second: Lumi_9
+  - first:
+      213: 4048505394022539696
+    second: Lumi_10
+  - first:
+      213: -1318156214710151479
+    second: Lumi_11
+  - first:
+      213: 8666616651939009106
+    second: Lumi_12
+  - first:
+      213: -4640810643100535386
+    second: Lumi_13
+  - first:
+      213: 7156349649167644350
+    second: Lumi_14
+  - first:
+      213: -3960413233691185104
+    second: Lumi_15
+  - first:
+      213: 3229062972773628342
+    second: Lumi_16
+  - first:
+      213: 5721552867718887462
+    second: Lumi_17
+  - first:
+      213: -2164031549865520724
+    second: Lumi_18
+  - first:
+      213: -3869174693027137102
+    second: Lumi_19
+  - first:
+      213: -4775698599988676276
+    second: Lumi_20
+  - first:
+      213: -3728455636742554895
+    second: Lumi_21
+  - first:
+      213: 544049841569045176
+    second: Lumi_22
+  - first:
+      213: -1075201288770696879
+    second: Lumi_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lumi_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 180
+        width: 86
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caba87e5c696a9390800000000000000
+      internalID: -7810814689558352980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_1
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 180
+        width: 87
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a5a38e47a1650a0800000000000000
+      internalID: -6893293090229298529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_2
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 180
+        width: 86
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104d6cfa1b5948ea0800000000000000
+      internalID: -5871403423793490943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 181
+        width: 86
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5feb3f796b03e6640800000000000000
+      internalID: 5075047390884642549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_4
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 180
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120a45d39f2c4d110800000000000000
+      internalID: 1284866169439035425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_5
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 180
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e20f18edbc3454b0800000000000000
+      internalID: -5452666462497996064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_6
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 123
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0b1bb155f1a21c0800000000000000
+      internalID: -4527772024970301221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_7
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 123
+        width: 77
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faa514ff3078de60800000000000000
+      internalID: 7987257359121885937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 123
+        width: 86
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c311566347cb0e0800000000000000
+      internalID: -2252797936619406310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_9
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 123
+        width: 86
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b805a07498924f0800000000000000
+      internalID: -852999716201264351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_10
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 123
+        width: 86
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b167f9b43e2f2830800000000000000
+      internalID: 4048505394022539696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_11
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 123
+        width: 86
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c65ab718e7f4bde0800000000000000
+      internalID: -1318156214710151479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 65
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2525f4f5de1064870800000000000000
+      internalID: 8666616651939009106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 65
+        width: 78
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5f324ee47889fb0800000000000000
+      internalID: -4640810643100535386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_14
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 65
+        width: 78
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6f0270716705360800000000000000
+      internalID: 7156349649167644350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_15
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 65
+        width: 77
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030b41aa529c909c0800000000000000
+      internalID: -3960413233691185104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_16
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 65
+        width: 86
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9f9895aafefcc20800000000000000
+      internalID: 3229062972773628342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_17
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 65
+        width: 86
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6287004e40a076f40800000000000000
+      internalID: 5721552867718887462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 86
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1178b55c0d7f1e0800000000000000
+      internalID: -2164031549865520724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_19
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 6
+        width: 87
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9bf20dd1eed4ac0800000000000000
+      internalID: -3869174693027137102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_20
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 7
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4938511d6f49bdb0800000000000000
+      internalID: -4775698599988676276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_21
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 7
+        width: 77
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa38234a5dd14cc0800000000000000
+      internalID: -3728455636742554895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_22
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 4
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba94dac27adc8700800000000000000
+      internalID: 544049841569045176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumi_23
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 7
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159c7c0ef1e1411f0800000000000000
+      internalID: -1075201288770696879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lumi_0: -7810814689558352980
+      Lumi_1: -6893293090229298529
+      Lumi_10: 4048505394022539696
+      Lumi_11: -1318156214710151479
+      Lumi_12: 8666616651939009106
+      Lumi_13: -4640810643100535386
+      Lumi_14: 7156349649167644350
+      Lumi_15: -3960413233691185104
+      Lumi_16: 3229062972773628342
+      Lumi_17: 5721552867718887462
+      Lumi_18: -2164031549865520724
+      Lumi_19: -3869174693027137102
+      Lumi_2: -5871403423793490943
+      Lumi_20: -4775698599988676276
+      Lumi_21: -3728455636742554895
+      Lumi_22: 544049841569045176
+      Lumi_23: -1075201288770696879
+      Lumi_3: 5075047390884642549
+      Lumi_4: 1284866169439035425
+      Lumi_5: -5452666462497996064
+      Lumi_6: -4527772024970301221
+      Lumi_7: 7987257359121885937
+      Lumi_8: -2252797936619406310
+      Lumi_9: -852999716201264351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
